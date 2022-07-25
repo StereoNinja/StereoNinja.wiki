@@ -4,7 +4,7 @@ Items needed:
 * an (original) Raspberry Pi v1 or v2 camera
 * 3d printed lens holder (https://www.thingiverse.com/thing:2961218)
 * 2x M2.5 screws
-* small piece of strong, double-side sticky tape
+* small piece of strong, double-side sticky tape, e.g. thin VHB tape <1mm thickness
 
 **For all steps: be careful! Do not damage the sensor, the cable or the connectors!**
 
