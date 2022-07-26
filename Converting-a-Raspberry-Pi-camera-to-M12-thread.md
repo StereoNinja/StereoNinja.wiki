@@ -1,7 +1,7 @@
 This guide shows how to convert a Raspberry Pi camera to M12 thread (a.k.a. S-mount) using a 3d printed fixture
 
 Items needed:
-* an (original) Raspberry Pi v1 or v2 camera
+* an (original) Raspberry Pi v2 camera
 * 3d printed lens holder (https://www.thingiverse.com/thing:2961218)
 * 2x M2.5 screws
 * small piece of strong, double-side sticky tape, e.g. thin VHB tape <1mm thickness
