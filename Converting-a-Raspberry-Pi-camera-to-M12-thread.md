@@ -29,11 +29,16 @@ Then carefully lift off the camera module and remove the glue under it (we need 
 ![Image7720743845251000893](https://user-images.githubusercontent.com/640901/180842276-be883e8b-8c2a-4b2f-9179-10debb4069fd.jpg)
 ![Image8392015631452969143](https://user-images.githubusercontent.com/640901/180842440-fe7ea56f-1064-4aac-9876-ae0a78adc38f.jpg)
 
-Now we remove the lens. We replace it with a M12 threaded lens, so we do not need it any more. I'd suggest to keep it anyway, so be careful and do not scratch it. The lens can to screwed out by rotating it anti-clockwise. You can use a set of pliers to do that. If you have problems, you can also try a 3d printed tool designed for this specific task: https://www.thingiverse.com/thing:4774511
+Now we remove the lens. We replace it with a M12 threaded lens, so we do not need it any more. I'd suggest to keep it anyway, so be careful and do not scratch it. The lens can to screwed out by rotating it anti-clockwise. The Pi cam comes with a white "wheel" tool that lets you do that easily:
+
+![Image7086595450478457419](https://user-images.githubusercontent.com/640901/180999828-3bc3d23d-fd8a-4793-a84f-c622cdba1b10.jpg)
+![Image1114355237742376596](https://user-images.githubusercontent.com/640901/180843750-feb57896-40ae-4221-9e4e-ec96adbd4074.jpg)
+
+You can also use a set of pliers to do that if you do not have the tool. If you have problems, you can also try a 3d printed tool: https://www.thingiverse.com/thing:4774511
 
 ![Image5513300407185744137](https://user-images.githubusercontent.com/640901/180843719-be409a55-7196-4ed8-8b8c-894c8ecbd53d.jpg)
 ![Image7964327414816687666](https://user-images.githubusercontent.com/640901/180843733-1b783cc8-4370-4c22-8dd9-911d575f3768.jpg)
-![Image1114355237742376596](https://user-images.githubusercontent.com/640901/180843750-feb57896-40ae-4221-9e4e-ec96adbd4074.jpg)
+
 
 **The camera sensor is now unprotected! Make sure you do not touch or even damage the sensor in the following steps!**
 
