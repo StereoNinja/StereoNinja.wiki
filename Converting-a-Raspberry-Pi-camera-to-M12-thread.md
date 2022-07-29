@@ -3,7 +3,7 @@ This guide shows how to convert a Raspberry Pi camera to M12 thread (a.k.a. S-mo
 Items needed:
 * an (original) Raspberry Pi v2 camera
 * 3d printed lens holder (https://www.thingiverse.com/thing:2961218)
-* 2x M2.5 screws
+* 2x M2x8 screws
 * small piece of strong, double-side sticky tape, e.g. thin VHB tape <1mm thickness
 
 **For all steps: be careful! Do not damage the sensor, the cable or the connectors!**
@@ -58,7 +58,7 @@ Now we put the sensor back on the PCB. Our suggested way to do this:
 ![Image992514592725236178](https://user-images.githubusercontent.com/640901/180844790-20ccd690-656a-4e5c-b850-6f3c1fd9b431.jpg)
 ![Image2851073561311163789](https://user-images.githubusercontent.com/640901/180844815-0c851713-9d77-4930-a2f4-6a5703aa79a5.jpg)
 
-Finally, put the 3d printed lens holder over the sensor. There is a cutout for the cable, defining the orientation. The alignment is done by two M2.5 screws. For use in StereoNinja, the screws go into the camera holder. We suggest to attach it there immediately, as the lens holder also protects the sensor. For the same reason also screw in a M12 lens at all time.
+Finally, put the 3d printed lens holder over the sensor. There is a cutout for the cable, defining the orientation. The alignment is done by two M2 screws. For use in StereoNinja, the screws go into the camera holder. We suggest to attach it there immediately, as the lens holder also protects the sensor. For the same reason also screw in a M12 lens at all time.
 
 ![Image7550020075033378780](https://user-images.githubusercontent.com/640901/180845885-15688bfa-402b-4059-a8c4-aa786030a7e9.jpg)
 ![Image1754890696017754458](https://user-images.githubusercontent.com/640901/180845904-f6be9f2b-498f-4971-9a5d-ae9cc8e096e1.jpg)
